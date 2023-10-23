@@ -1,7 +1,7 @@
 .Shared Links
 [width="300", height="400", options="header, footer"]
 |===
-| link:https://example.com/link1[GET YOUR LINK HERE JUST PLAY AND SUBMIT A STORY]
+| link:https://github.com/Nbtguyoriginal/Chatgame_demo[GET YOUR LINK HERE JUST PLAY AND SUBMIT A STORY]
 |
 | link:https://chat.openai.com/share/ada53c0e-579c-450d-9442-76d65e7f643d[●first adventure from a user●]
 |===
