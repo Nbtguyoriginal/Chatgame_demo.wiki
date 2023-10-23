@@ -3,5 +3,5 @@
 |===
 | link:https://example.com/link1[https://example.com/link1]
 |
-| link:https://chat.openai.com/share/ada53c0e-579c-450d-9442-76d65e7f643d[https://chat.openai.com/share/ada53c0e-579c-450d-9442-76d65e7f643d]
+| link:https://chat.openai.com/share/ada53c0e-579c-450d-9442-76d65e7f643d[●first adventure from a user●]
 |===
